@@ -3,7 +3,7 @@
 
 ## Sepsis Patient Information
 
-### Data last updated: 2026-11-30 20:44:09
+### Data last updated: 2026-12-01 15:39:20
 
 #### Current Vitals for Patients with Sepsis
 
